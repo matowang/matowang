@@ -1,8 +1,8 @@
 # Hi there!🐳
 
-🔭 I’m currently working on a Web App using GTP-3
+🔭 I’m currently working at [Pickupp](http://pickupp.io/)
 
-✒️ I'm currently learning Prisma
+✒️ I'm currently learning gRPC
 
 🧐 Checkout my portfolio at [matowang.com](http://matowang.com/)
 
