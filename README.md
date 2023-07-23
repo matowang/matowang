@@ -1,8 +1,6 @@
 # Hi there!🐳
 
-🔭 I’m currently working at [Pickupp](http://pickupp.io/)
-
-✒️ I'm currently learning websockets
+✒️ I'm currently learning langchain
 
 🧐 Checkout my portfolio at [matowang.com](http://matowang.com/)
 
