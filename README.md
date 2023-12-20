@@ -1,6 +1,6 @@
 # Hi there!🐳
 
-✒️ I'm currently learning langchain
+✒️ I'm currently learning AWS
 
 🧐 Checkout my portfolio at [matowang.com](http://matowang.com/)
 
