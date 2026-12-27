@@ -1,24 +1,7 @@
-# Hi there!🐳
+# Hey, I'm Matthew 🐳
 
-✒️ I'm currently learning AWS
+Software Lead based in Taiwan. I build web apps and teach developers how to work with AI.
 
-🧐 Checkout my portfolio at [matowang.com](http://matowang.com/)
+Currently exploring AI agents, developer tooling, and TypeScript.
 
-🌎 I’m looking to collaborate on projects that can help the world
-
-💬 Ask me about anything!
-
-<!--
-**matowang/matowang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[matoapps.com](https://matoapps.com)
